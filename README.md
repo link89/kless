@@ -1,2 +1,2 @@
 # kless
-Use kubernetes with less boilerplate code.
+Use **k**ubernetes with **less** boilerplate code.
