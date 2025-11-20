@@ -1,0 +1,19 @@
+[project]
+name = "kless"
+version = "0.0.1.dev0"
+description = "Use kubernetes with less boilerplate code."
+authors = [
+    {name = "weihong.xu",email = "xuweihong.cn@gmail.com"}
+]
+license = {text = "MIT"}
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+]
+packages = [{include = "kless"}]
+
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
